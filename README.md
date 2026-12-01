@@ -21,6 +21,11 @@ AI software engineer in Taipei. I build things that run by themselves every day.
 
 Four years of computer vision on Nvidia Jetson (Qt C++, YOLOv7/v9, TensorRT, CUDA) for licence-plate recognition, traffic enforcement and highway monitoring. Reworked the edge pipeline with FFmpeg and hardware decoding for a 3–5x faster frame path.
 
+**Teaching, awards and research**
+
+- Student lecturer for Chung Yuan Christian University's cross-department AI workshops (a self-driving car plus image recognition). Received the university's award for outstanding lecturing (Nov 2019) and was featured in the campus magazine.
+- Master's research: detecting vehicles at arbitrary orientations in drone (UAV) aerial images, building on SCRDet. Took part in CVGIP 2020.
+
 **I like**
 
 Indicators and backtesting · data visualisation · schedulers and automation · multi-step LLM workflows
