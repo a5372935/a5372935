@@ -24,7 +24,7 @@ Four years of computer vision on Nvidia Jetson (Qt C++, YOLOv7/v9, TensorRT, CUD
 **Teaching, awards and research**
 
 - Student lecturer for Chung Yuan Christian University's cross-department AI workshops (a self-driving car plus image recognition). Received the university's award for outstanding lecturing (Nov 2019) and was featured in the campus magazine.
-- Master's research: detecting vehicles at arbitrary orientations in drone (UAV) aerial images, building on SCRDet. Took part in CVGIP 2020.
+- Master's thesis on oriented vehicle detection in drone (UAV) aerial images, building on SCRDet. Paper: "Oriented Vehicle Detection in Aerial Images", CVGIP 2020.
 
 **I like**
 
